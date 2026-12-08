@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ccpod-cloud.github.io/leggivoce/privacy/">
+<title>Leggivoce · Privacy</title>
+<style>
+:root{--ink:#14181f;--muted:#5a6270;--bg:#f6f7f9;--card:#fff;--line:#dfe3ea;--primary:#2255d4}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ebf0;--muted:#a1a9b8;--bg:#0f1218;--card:#161b24;--line:#2a313e;--primary:#7aa2ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:30px;line-height:1.2;margin:8px 0 6px}h2{font-size:19px;margin:28px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+.muted{color:var(--muted)}hr{border:0;border-top:1px solid var(--line);margin:44px 0}
+a{color:var(--primary)}li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="../">← Leggivoce</a> · <a href="#en" lang="en">English</a> · <a href="#delete">Cancella i dati / Delete data</a></p>
+<section lang="it">
+<h1>Informativa sulla privacy di Leggivoce</h1>
+<p>Ultimo aggiornamento: 8 dicembre 2026. Versione dell'app: 1.0.</p>
+<h2>1. Chi siamo</h2>
+<p>Titolare del trattamento: Agere Lab, e-mail ciao@agerelab.online. Non è stato nominato un DPO.</p>
+<h2>2. In breve</h2>
+<p>Leggivoce non richiede un account. I tuoi testi, i documenti che importi, le cartelle, i punti chiave, la posizione di lettura e le impostazioni restano sul tuo telefono. Non inviamo i tuoi testi ai nostri server: non abbiamo un server che li riceve. Non ci sono pubblicità, strumenti nostri di analisi dell'uso, segnalazione automatica degli errori, intelligenza artificiale né tracciamento tra app e siti. Le uniche connessioni verso servizi terzi sono: RevenueCat per gli acquisti (punto 8); su Android, ML Kit di Google per il riconoscimento del testo nelle foto (punto 4); le voci del telefono che usano la rete, se ne scegli una (punto 6). Le pagine di questa informativa sono ospitate su GitHub Pages (punto 7).</p>
+<h2>3. Dati che restano sul telefono</h2>
+<p>Nella memoria dell'app, sul tuo telefono, si salvano: i documenti (titolo, testo diviso in frasi, lingua, voce scelta, velocità), le cartelle, i punti chiave, la posizione di lettura, le statistiche di ascolto, le voci preferite e le impostazioni (lingua, tema dell'app, tema di lettura, carattere). Noi non riceviamo questi dati e non possiamo vederli. Se disinstalli l'app, il sistema li cancella, salvo le copie di backup del sistema (punto 3.1) e i file che hai esportato.</p>
+<p>L'app tiene anche un registro tecnico di diagnostica sul telefono (orari, esiti, versione del sistema e modello del telefono), con un massimo di 2.000 righe, a rotazione. Il registro non contiene mai il testo dei tuoi documenti. La schermata Diagnostica si apre solo con sette tocchi sulla versione in Impostazioni: esce dal telefono solo con «Copia rapporto», che copi tu.</p>
+<p>La lingua scelta e una copia dello stato Pro sono salvate anche nella memoria locale della finestra dell'app (localStorage).</p>
+<h3>3.1 Backup del sistema</h3>
+<p>Su iPhone la libreria, i testi e i punti chiave stanno nella cartella dei documenti dell'app, che il backup del telefono include: secondo le impostazioni del telefono possono finire nel backup iCloud o nel backup sul computer. È una scelta voluta, perché ti permette di ritrovare la libreria cambiando telefono. Nel backup iCloud o del computer finiscono anche il registro di diagnostica (cartella Library/Application Support/diagnostica) e la posizione di lettura e i segni, salvati in UserDefaults. Questi backup li gestisce Apple, non noi. La cache dell'app, con i PDF originali, non va nel backup.</p>
+<p>Su Android l'app non partecipa al backup di sistema (allowBackup disattivato): i testi non lasciano il telefono nemmeno attraverso il backup di Google. Alcuni telefoni, quando trasferisci i dati da un telefono all'altro con cavo o Wi-Fi, possono comunque copiare i dati dell'app.</p>
+<h2>4. Testi, PDF e foto: come vengono trattati</h2>
+<p>Puoi incollare un testo, aprire un PDF che è sul telefono o fotografare le pagine. Il testo viene letto e diviso in frasi sul telefono. Dei PDF si salva il testo estratto. Solo se un documento supera il limite della versione gratuita, il PDF originale (fino a 40 MB) resta in una cache del telefono, per completare il documento dopo l'acquisto di Pro. Il sistema può cancellare questa cache: in quel caso il documento resta tagliato e l'app ti chiede di riaprire il PDF.</p>
+<p>Le foto non vengono inviate ai nostri server e non vengono copiate nell'archivio né salvate nella libreria Foto del telefono: si conserva solo il testo riconosciuto. Durante il riconoscimento la foto sta in una cartella temporanea dell'app: su Android nella cartella esterna dell'app (Android/data/&lt;pacchetto&gt;/files/Pictures) e nella cache; su iPhone nella cartella temporanea (lo scanner di iPhone non scrive immagini su disco). L'app cancella questa copia subito dopo il riconoscimento, riuscito o no. Se l'app si chiude prima, la copia viene tolta al successivo avvio, e «Cancella tutti i miei dati» la toglie. La foto originale nella galleria o nell'app Foto resta tua: l'app non la cancella. Il riconoscimento avviene sul telefono. Su iPhone usa lo scanner e il riconoscimento del testo di sistema di Apple (VisionKit e Vision). Su Android usa ML Kit Text Recognition di Google, incluso nell'app. Il testo delle foto e dei documenti non esce dal telefono, salvo le voci che usano la rete (punto 6) e i file che esporti tu.</p>
+<p>Su Android, ML Kit può inviare a Google queste informazioni: informazioni sul dispositivo (produttore, modello, versione del sistema, acceleratori ML), informazioni sull'app (nome del pacchetto, versione), identificativo per installazione (non identifica una persona o un telefono), metriche di prestazione (latenza), configurazione (formato e risoluzione dell'immagine), dimensione di ingresso e uscita, tipo di evento e codici di errore. Mai il contenuto delle foto né il testo riconosciuto. Vengono inviati a Google con HTTPS, per diagnostica e analisi d'uso; secondo Google non sono condivisi con terzi. Non sono collegati alla persona dall'app. ML Kit può inviarli anche se non usi «Fotografa le pagine». Fonte: la pagina di Google sulla divulgazione dei dati di ML Kit.</p>
+<h2>5. Permessi e notifiche</h2>
+<ul>
+<li><strong>iPhone, fotocamera:</strong> serve per fotografare le pagine che vuoi ascoltare. Il sistema chiede il permesso quando usi la fotocamera (con «Fotografa»). Se lo neghi, puoi comunque scegliere una foto già presente sul telefono.</li>
+<li><strong>iPhone, foto:</strong> la libreria foto serve solo a leggere le immagini che scegli. L'app non legge la libreria in automatico e non salva nulla nelle Foto.</li>
+<li><strong>iPhone, audio in background:</strong> l'app dichiara la modalità audio in background, perché la lettura possa continuare quando l'app non è in primo piano.</li>
+<li><strong>Android, internet:</strong> serve per gli acquisti (punto 8), per le voci che usano la rete (punto 6) e per il riconoscimento delle foto (punto 4). Il testo dei tuoi documenti non viene inviato dall'app ai nostri server.</li>
+<li><strong>Android, notifiche:</strong> dal primo «Ascolta», Android 13 e successivi chiede il permesso di mostrare notifiche. Se lo rifiuti, la lettura continua. Durante la lettura in secondo piano Android mostra una notifica di controllo multimediale, con i comandi di riproduzione, come fanno le app di musica e podcast. Non usiamo notifiche push.</li>
+<li><strong>Promemoria dei backup:</strong> se hai almeno 3 documenti e non fai un backup da più di 30 giorni, l'app te lo segnala con un avviso nella schermata Impostazioni. Non è una notifica.</li>
+</ul>
+<p>L'app non chiede accesso a posizione, rubrica o microfono.</p>
+<h2>6. Voci del telefono</h2>
+<p>La lettura usa le voci installate sul tuo telefono: su iPhone le voci di sistema, su Android il motore di sintesi vocale del telefono. Alcune voci possono usare la rete, perché il sistema le scarica dal suo servizio: l'app le segnala con la dicitura «usa la rete» e non le sceglie mai da sola. Se ne scegli una, il testo passa dal servizio di sintesi del sistema, che applica la sua informativa, e non dai nostri server.</p>
+<h2>7. Connessioni</h2>
+<ul>
+<li>RevenueCat: l'app si collega a RevenueCat per leggere lo stato dell'acquisto e il prezzo dello store, anche se non acquisti niente (punto 8).</li>
+<li>ML Kit di Google (solo Android): vedi punto 4.</li>
+<li>Link: aprono nel browser questa informativa e i termini d'uso, oppure la tua app di posta per scriverci. Si aprono solo con un tuo tocco.</li>
+<li>Queste pagine sono ospitate su GitHub Pages, servizio di GitHub, Inc. (USA): come ogni sito, GitHub riceve i dati tecnici della richiesta, per esempio l'indirizzo IP.</li>
+</ul>
+<p>Oltre a quelle già indicate, cioè gli acquisti tramite lo store (Apple StoreKit o Google Play Billing, punto 8) e la richiesta di recensione dello store (il sistema può chiedere di valutare l'app), non ci sono altre connessioni di rete. Nessun dato di lettura, di documento o di ascolto viene inviato da noi o da servizi terzi di analisi.</p>
+<h2>8. Acquisti e RevenueCat</h2>
+<p>Leggivoce Pro è un acquisto in-app una tantum (prodotto «Leggivoce Pro»), non un abbonamento, gestito da Apple App Store o Google Play. Il prezzo è indicato nello store prima dell'acquisto. Noi non vediamo e non conserviamo i dati di pagamento come carta, nome e indirizzo. Su Android l'acquisto passa dalla libreria di fatturazione di Google Play, che comunica con Google secondo l'informativa di Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<p>Per verificare l'acquisto, ripristinarlo su un altro dispositivo e avere statistiche aggregate sulle vendite (per esempio quanti acquisti per paese) usiamo RevenueCat, servizio di RevenueCat, Inc. (USA). L'SDK di RevenueCat si avvia quando apri l'app. RevenueCat riceve: un identificativo casuale generato dall'SDK (App User ID), che è un dato pseudonimo perché non contiene il tuo nome o la tua e-mail ma identifica la tua installazione; le informazioni sull'acquisto (prodotto, stato, cronologia acquisti); dati tecnici della richiesta come l'indirizzo IP e il tipo di dispositivo. Questi dati non sono collegati alla tua identità e non sono usati per tracciarti. L'app non invia a RevenueCat i tuoi testi, i documenti, le cartelle o i punti chiave. RevenueCat agisce come nostro responsabile del trattamento. Informativa di RevenueCat: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<h2>9. Cosa non facciamo</h2>
+<p>L'app non ha account, pubblicità, strumenti nostri che analizzano come la usi, segnalazione automatica degli errori, intelligenza artificiale o tracciamento tra app e siti. Non vendiamo dati e non prendiamo decisioni automatizzate che ti riguardano.</p>
+<h2>10. Cancella tutti i dati</h2>
+<p>Puoi eliminare un documento dalla libreria. In Impostazioni, la voce «Cancella tutti i miei dati», dopo una conferma scritta, cancella da questo telefono documenti, cartelle, punti chiave, posizioni di lettura, statistiche, impostazioni, la cartella dei testi, i PDF originali in cache, i file temporanei e le copie temporanee delle foto, e riporta la lingua alla lingua del telefono. Ferma anche la lettura e toglie il registro di diagnostica. L'acquisto di Pro resta, perché è legato al tuo account dello store, e si ripristina con «Ripristina acquisti». «Cancella tutti i miei dati» non tocca i file di backup che hai esportato né le copie già presenti nel backup di sistema o di iCloud.</p>
+<h2>11. Conservazione e base giuridica</h2>
+<ul>
+<li>Dati sul telefono: restano sul telefono finché non li elimini dall'app o non disinstalli l'app. Non li trattiamo noi.</li>
+<li>Dati dell'acquisto presso RevenueCat: li conserviamo finché servono per riconoscere e ripristinare il tuo acquisto, secondo la politica di RevenueCat, oppure finché non ci chiedi di cancellarli, salvo quelli che dobbiamo conservare per obblighi di legge. Base giuridica: esecuzione del contratto (art. 6.1.b GDPR), cioè fornirti la versione Pro che hai acquistato.</li>
+<li>L'identificativo di RevenueCat e i dati tecnici delle richieste, come l'indirizzo IP, ricevuti all'avvio dell'app anche se non hai acquistato niente, e i dati tecnici ricevuti da GitHub quando apri queste pagine: base giuridica il nostro legittimo interesse a far funzionare e proteggere l'app e il sito (art. 6.1.f GDPR). Li conservano RevenueCat e GitHub secondo le loro informative.</li>
+<li>Dati inviati a Google da ML Kit: li tratta Google secondo le sue condizioni e la sua informativa (vedi punto 4).</li>
+<li>E-mail che ci scrivi: usiamo il tuo indirizzo e il contenuto del messaggio solo per risponderti, e li conserviamo per il tempo necessario a gestire la richiesta. Base giuridica: esecuzione di una tua richiesta (art. 6.1.b GDPR) o nostro legittimo interesse a darti assistenza (art. 6.1.f).</li>
+<li>Trasferimento negli Stati Uniti: RevenueCat, Google LLC (libreria di fatturazione di Google Play e ML Kit) e GitHub hanno sede negli Stati Uniti. Per RevenueCat il trasferimento avviene con le clausole contrattuali standard previste dal suo accordo sul trattamento dei dati; per gli altri fornitori, con le garanzie indicate nelle loro informative.</li>
+</ul>
+<h2>12. I tuoi diritti</h2>
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, e di non essere sottoposto a decisioni automatizzate (artt. 15-22 GDPR). Per esercitarli scrivi a ciao@agerelab.online: rispondiamo entro 30 giorni. Per i dati di acquisto presso RevenueCat indica, se la conosci, la data dell'acquisto, così possiamo trovare il tuo identificativo e chiederne la cancellazione. Per i dati ricevuti da GitHub o Google puoi rivolgerti anche direttamente a loro. Hai anche diritto di proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it) o all'autorità di controllo del paese in cui vivi.</p>
+<h2 id="delete">13. Come eliminare i dati</h2>
+<ul>
+<li><strong>Documenti, cartelle, punti chiave, posizioni e impostazioni</strong>: usa «Cancella tutti i miei dati» in Impostazioni oppure disinstalla l'app. I file esportati e le copie del backup di sistema li gestisci tu dal telefono e dal tuo account Apple o Google.</li>
+<li><strong>Dati dell'acquisto</strong>, cioè l'identificativo presso RevenueCat: scrivi a <a href="mailto:ciao@agerelab.online?subject=Eliminazione%20dati%20Leggivoce">ciao@agerelab.online</a> con oggetto «Eliminazione dati Leggivoce». Rispondiamo entro 30 giorni. Lo storico degli acquisti resta presso Apple o Google secondo le loro regole.</li>
+</ul>
+<h2>14. Minori</h2>
+<p>L'app non è rivolta ai bambini. Non raccogliamo consapevolmente dati di minori.</p>
+<h2>15. Modifiche</h2>
+<p>Se cambierà qualcosa, per esempio con l'aggiunta di nuove funzioni che inviano dati, aggiorneremo prima questa informativa e la data in alto, e aggiorneremo la dichiarazione dei dati negli store.</p>
+<h2>16. Contatti</h2>
+<p>ciao@agerelab.online. Di solito rispondiamo in pochi giorni.</p>
+<p>Leggi anche i <a href="../terms/">Termini d'uso</a>.</p>
+</section>
+<hr>
+<section lang="en" id="en">
+<p class="muted"><a href="#delete-en">Delete data</a></p>
+<h1>Leggivoce Privacy Policy</h1>
+<p>Last updated: 8 December 2026. App version: 1.0.</p>
+<h2>1. Who we are</h2>
+<p>Data controller: Agere Lab, email ciao@agerelab.online. No DPO has been appointed.</p>
+<h2>2. In short</h2>
+<p>Leggivoce needs no account. Your texts, the documents you import, folders, key points, reading position and settings stay on your phone. We do not send your texts to our servers: we have no server that receives them. There are no ads, no analytics tools of ours, no automatic error reporting, no artificial intelligence and no cross-app or cross-site tracking. The only third-party services the app connects to are: RevenueCat for purchases (section 8); on Android, Google's ML Kit for text recognition in photos (section 4); phone voices that use the network, if you choose one (section 6). The pages of this policy are hosted on GitHub Pages (section 7).</p>
+<h2>3. Data that stays on your device</h2>
+<p>In the app's storage on your phone the app saves: documents (title, text split into sentences, language, chosen voice, speed), folders, key points, reading position, listening statistics, favourite voices and settings (language, app theme, reading theme, font). We do not receive this data and cannot see it. If you uninstall the app, the system deletes it, except for system backup copies (section 3.1) and files you exported.</p>
+<p>The app also keeps a technical diagnostic log on your phone (times, outcomes, system version and phone model), up to 2,000 lines, rotated. The log never contains the text of your documents. The Diagnostics screen opens only after seven taps on the version in Settings; data leaves your phone only with "Copia rapporto", which you copy yourself.</p>
+<p>The chosen language and a copy of your Pro status are also kept in the local storage of the app's web view (localStorage).</p>
+<h3>3.1 System backups</h3>
+<p>On iPhone, the library, texts and key points are kept in the app's documents folder, which your phone's backup includes: depending on your phone's settings they may be included in iCloud Backup or in a computer backup. This is intentional, because it lets you find your library again when you change phone. The diagnostic log (folder Library/Application Support/diagnostica) and the reading position and marks, stored in UserDefaults, are also included in iCloud or computer backups. Apple, not us, manages these backups. The app's cache, including the original PDFs, is not included in backups.</p>
+<p>On Android the app does not take part in the system backup (allowBackup turned off): your texts do not leave the phone even through Google's backup. Some phones, when you transfer data from one phone to another by cable or Wi-Fi, may still copy the app's data.</p>
+<h2>4. Texts, PDFs and photos: how they are handled</h2>
+<p>You can paste a text, open a PDF stored on your phone or photograph pages. The text is read and split into sentences on your phone. Of PDFs, only the extracted text is saved. Only if a document exceeds the free version's limit is the original PDF (up to 40 MB) kept in a cache on your phone, so that the document can be completed after you buy Pro. The system may clear this cache: in that case the document stays cut short and the app asks you to open the PDF again.</p>
+<p>Photos are not sent to our servers, are not copied into the library and are not saved to the Photos app of your phone: only the recognised text is kept. During recognition the photo sits in a temporary folder of the app: on Android in the app's external folder (Android/data/&lt;package&gt;/files/Pictures) and in the cache; on iPhone in the temporary folder (the iPhone scanner writes no images to disk). The app deletes this copy right after recognition, whether it succeeds or not. If the app is closed first, the copy is removed at the next launch, and "Delete all my data" removes it. The original photo in your gallery or Photos app stays yours: the app does not delete it. Recognition happens on the phone. On iPhone it uses Apple's system scanner and text recognition (VisionKit and Vision). On Android it uses Google's ML Kit Text Recognition, included in the app. The text of photos and documents does not leave the phone, except voices that use the network (section 6) and files you export yourself.</p>
+<p>On Android, ML Kit may send the following information to Google: device information (manufacturer, model, system version, ML accelerators), app information (package name, version), an installation identifier (does not identify a person or a phone), performance metrics (latency), configuration (image format and resolution), input and output size, event type and error codes. Never the content of photos or the recognised text. They are sent to Google over HTTPS, for diagnostics and usage analysis; according to Google they are not shared with third parties. They are not linked to you by the app. ML Kit may send them even if you do not use "Photograph pages". Source: Google's page on ML Kit data disclosure.</p>
+<h2>5. Permissions and notifications</h2>
+<ul>
+<li><strong>iPhone, camera:</strong> needed to photograph the pages you want to listen to. The system asks for permission when you use the camera (with "Take photo"). If you refuse, you can still choose a photo already on the phone.</li>
+<li><strong>iPhone, photos:</strong> the photo library is used only to read the images you choose. The app does not read the library automatically and does not save anything to Photos.</li>
+<li><strong>iPhone, background audio:</strong> the app declares background audio mode, so that reading can continue when the app is not in the foreground.</li>
+<li><strong>Android, internet:</strong> needed for purchases (section 8), for voices that use the network (section 6) and for photo recognition (section 4). The app does not send the text of your documents to our servers.</li>
+<li><strong>Android, notifications:</strong> from the first "Listen", Android 13 and later asks for permission to show notifications. If you refuse, reading continues. While reading in the background, Android shows a media control notification with playback controls, as music and podcast apps do. We do not use push notifications.</li>
+<li><strong>Backup reminder:</strong> if you have at least 3 documents and have not made a backup for more than 30 days, the app tells you with a notice in the Settings screen. It is not a notification.</li>
+</ul>
+<p>The app does not ask for access to location, contacts or the microphone.</p>
+<h2>6. Phone voices</h2>
+<p>Reading uses the voices installed on your phone: on iPhone the system voices, on Android the phone's text-to-speech engine. Some voices may use the network, because the system downloads them from its service: the app labels them "uses the network" and never chooses them by itself. If you choose one, the text passes through the system's speech service, which applies its own privacy notice, not through our servers.</p>
+<h2>7. Connections</h2>
+<ul>
+<li>RevenueCat: the app connects to RevenueCat to read your purchase status and the store price, even if you buy nothing (section 8).</li>
+<li>Google ML Kit (Android only): see section 4.</li>
+<li>Links: they open this policy and the terms of use in the browser, or your mail app to write to us. They open only when you tap them.</li>
+<li>These pages are hosted on GitHub Pages, a service of GitHub, Inc. (USA): like any website, GitHub receives technical request data, for example your IP address.</li>
+</ul>
+<p>Besides those already listed, that is purchases through the store (Apple StoreKit or Google Play Billing, section 8) and the store's review request (the system may ask you to rate the app), there are no other network connections. No reading, document or listening data is sent by us or by third-party analytics services.</p>
+<h2>8. Purchases and RevenueCat</h2>
+<p>Leggivoce Pro is a one-time in-app purchase (product "Leggivoce Pro"), not a subscription, handled by Apple App Store or Google Play. The price is shown in the store before you buy. We do not see or store payment details such as card, name and address. On Android the purchase goes through the Google Play Billing Library, which communicates with Google under Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<p>To verify the purchase, restore it on another device and see aggregated sales statistics (for example purchases per country) we use RevenueCat, a service of RevenueCat, Inc. (USA). The RevenueCat SDK starts when you open the app. RevenueCat receives: a random identifier generated by the SDK (App User ID), which is pseudonymous data because it does not contain your name or email but identifies your installation; purchase information (product, status, purchase history); technical request data such as IP address and device type. This data is not linked to your identity and is not used to track you. The app does not send your texts, documents, folders or key points to RevenueCat. RevenueCat acts as our processor. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<h2>9. What we do not do</h2>
+<p>The app has no account, no advertising, no tools of ours that analyse how you use it, no automatic error reporting, no artificial intelligence and no cross-app or cross-site tracking. We do not sell data and do not make automated decisions about you.</p>
+<h2>10. Delete all data</h2>
+<p>You can remove a document from the library. In Settings, the entry "Delete all my data", after a written confirmation, removes from this phone documents, folders, key points, reading positions, statistics, settings, the texts folder, the original PDFs in cache, temporary files and temporary photo copies, and sets the language back to the phone's language. It also stops reading and clears the diagnostic log. Your Pro purchase remains, because it is linked to your store account, and can be restored with "Restore purchases". "Delete all my data" does not touch backup files you exported or copies already in the system or iCloud backup.</p>
+<h2>11. Retention and legal basis</h2>
+<ul>
+<li>Data on the phone: it stays on the phone until you delete it in the app or uninstall the app. We do not process it.</li>
+<li>Purchase data at RevenueCat: we keep it as long as needed to recognise and restore your purchase, in line with RevenueCat's policy, or until you ask us to delete it, except data we must keep to meet legal obligations. Legal basis: performance of a contract (Art. 6(1)(b) GDPR), that is providing the Pro version you bought.</li>
+<li>The RevenueCat identifier and technical request data, such as your IP address, received when the app starts even if you have bought nothing, and technical data received by GitHub when you open these pages: legal basis our legitimate interest in running and protecting the app and the website (Art. 6(1)(f) GDPR). RevenueCat and GitHub keep it according to their policies.</li>
+<li>Data sent to Google by ML Kit: Google processes it under its own terms and privacy policy (see section 4).</li>
+<li>Emails you send us: we use your address and the message content only to reply, and keep them as long as needed to handle the request. Legal basis: Art. 6(1)(b) or 6(1)(f) GDPR.</li>
+<li>Transfer to the United States: RevenueCat, Google LLC (Google Play Billing Library and ML Kit) and GitHub are based in the United States. For RevenueCat the transfer relies on the standard contractual clauses in its data processing agreement; for the other providers, on the safeguards described in their own privacy notices.</li>
+</ul>
+<h2>12. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction, portability and objection, and not to be subject to automated decisions (Arts. 15-22 GDPR). To exercise them, write to ciao@agerelab.online: we reply within 30 days. For purchase data held by RevenueCat, give the purchase date if you know it, so we can find your identifier and ask for its deletion. For data received by GitHub or Google you can also contact them directly. You also have the right to lodge a complaint with the Italian Data Protection Authority, the Garante per la protezione dei dati personali (www.garanteprivacy.it), or with the supervisory authority of the country where you live.</p>
+<h2 id="delete-en">13. How to delete your data</h2>
+<ul>
+<li><strong>Documents, folders, key points, positions and settings</strong>: use "Delete all my data" in Settings or uninstall the app. You manage exported files and any system backup copies from your phone and your Apple or Google account.</li>
+<li><strong>Purchase data</strong>, that is your app identifier held by RevenueCat: email <a href="mailto:ciao@agerelab.online?subject=Data%20deletion%20Leggivoce">ciao@agerelab.online</a> with the subject "Data deletion Leggivoce". We reply within 30 days. Purchase history stays with Apple or Google under their own rules.</li>
+</ul>
+<h2>14. Children</h2>
+<p>The app is not aimed at children. We do not knowingly collect children's data.</p>
+<h2>15. Changes</h2>
+<p>If anything changes, for example with new features that send data, we will first update this policy and the date above, and update the data declaration in the stores.</p>
+<h2>16. Contact</h2>
+<p>ciao@agerelab.online. We usually reply within a few days.</p>
+<p>See also the <a href="../terms/#en">Terms of Use</a>.</p>
+</section>
+<p class="muted"><a href="../">Leggivoce</a> · Agere Lab · <a href="mailto:ciao@agerelab.online">ciao@agerelab.online</a></p>
+</main>
+</body>
+</html>
